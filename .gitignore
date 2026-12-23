@@ -1,0 +1,11 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Relatórios gerados (python -m src.gerar_relatorio --mes AAAA-MM)
+saida/
+~$*.xlsx
+
+.env

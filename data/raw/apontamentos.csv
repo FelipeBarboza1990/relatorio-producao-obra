@@ -1,0 +1,1317 @@
+data,obra,frente_servico,equipe,encarregado,servico,unidade,quantidade,horas_trabalhadas,horas_paradas,motivo_parada,meta_diaria
+2026-06-01,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,20.12,4.0,4.0,chuva,36.0
+2026-06-01,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,65.48,4.0,4.0,chuva,120.0
+2026-06-01,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,155.87,4.0,4.0,chuva,350.0
+2026-06-01,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,86.9,8.0,0.0,,90.0
+2026-06-01,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,86.9,8.0,0.0,,90.0
+2026-06-01,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,119.85,8.0,0.0,,120.0
+2026-06-01,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,652.22,4.0,4.0,quebra de equipamento,1200.0
+2026-06-01,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.74,8.0,0.0,,40.0
+2026-06-01,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,190.4,8.0,0.0,,180.0
+2026-06-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,533.22,8.0,0.0,,480.0
+2026-06-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,315.52,8.0,0.0,,400.0
+2026-06-02,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,22.55,5.0,3.0,quebra de equipamento,36.0
+2026-06-02,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,118.53,8.0,0.0,,120.0
+2026-06-02,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,339.82,8.0,0.0,,350.0
+2026-06-02,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,95.36,8.0,0.0,,90.0
+2026-06-02,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.09,8.0,0.0,,120.0
+2026-06-02,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1424.44,8.0,0.0,,1200.0
+2026-06-02,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.27,8.0,0.0,,40.0
+2026-06-02,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,171.85,8.0,0.0,,180.0
+2026-06-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,534.58,8.0,0.0,,480.0
+2026-06-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,436.19,8.0,0.0,,400.0
+2026-06-03,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,30.7,7.0,1.0,falta de material,36.0
+2026-06-03,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,126.35,8.0,0.0,,120.0
+2026-06-03,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,330.97,8.0,0.0,,350.0
+2026-06-03,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,65.49,6.0,2.0,quebra de equipamento,90.0
+2026-06-03,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,117.04,8.0,0.0,,120.0
+2026-06-03,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1123.2,7.0,1.0,falta de material,1200.0
+2026-06-03,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.76,8.0,0.0,,40.0
+2026-06-03,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,179.95,8.0,0.0,,180.0
+2026-06-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,486.83,8.0,0.0,,480.0
+2026-06-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,439.92,8.0,0.0,,400.0
+2026-06-04,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,17.35,4.0,4.0,falta de material,36.0
+2026-06-04,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,115.15,8.0,0.0,,120.0
+2026-06-04,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,370.94,8.0,0.0,,350.0
+2026-06-04,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,85.96,8.0,0.0,,90.0
+2026-06-04,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,109.27,8.0,0.0,,120.0
+2026-06-04,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,912.28,5.0,3.0,quebra de equipamento,1200.0
+2026-06-04,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,17.46,4.0,4.0,chuva,40.0
+2026-06-04,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,90.18,4.0,4.0,chuva,180.0
+2026-06-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,258.68,4.0,4.0,chuva,480.0
+2026-06-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,237.98,4.0,4.0,chuva,400.0
+2026-06-05,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,24.08,6.0,2.0,falta de material,36.0
+2026-06-05,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,135.25,8.0,0.0,,120.0
+2026-06-05,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,369.07,8.0,0.0,,350.0
+2026-06-05,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,94.75,8.0,0.0,,90.0
+2026-06-05,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,126.43,8.0,0.0,,120.0
+2026-06-05,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1411.33,8.0,0.0,,1200.0
+2026-06-05,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.8,8.0,0.0,,40.0
+2026-06-05,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,200.23,8.0,0.0,,180.0
+2026-06-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,552.0,8.0,0.0,,480.0
+2026-06-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,359.07,8.0,0.0,,400.0
+2026-06-08,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,28.87,6.0,2.0,chuva,36.0
+2026-06-08,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,79.67,6.0,2.0,chuva,120.0
+2026-06-08,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,286.89,6.0,2.0,chuva,350.0
+2026-06-08,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,94.54,8.0,0.0,,90.0
+2026-06-08,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,89.58,8.0,0.0,,120.0
+2026-06-08,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1453.13,8.0,0.0,,1200.0
+2026-06-08,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,28.4,6.0,2.0,quebra de equipamento,40.0
+2026-06-08,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,200.76,8.0,0.0,,180.0
+2026-06-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,501.79,8.0,0.0,,480.0
+2026-06-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,426.16,8.0,0.0,,400.0
+2026-06-09,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.36,8.0,0.0,,36.0
+2026-06-09,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,113.57,8.0,0.0,,120.0
+2026-06-09,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,365.73,8.0,0.0,,350.0
+2026-06-09,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,103.49,8.0,0.0,,90.0
+2026-06-09,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,123.54,8.0,0.0,,120.0
+2026-06-09,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,894.27,6.0,2.0,falta de material,1200.0
+2026-06-09,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.36,8.0,0.0,,40.0
+2026-06-09,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,216.1,8.0,0.0,,180.0
+2026-06-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,480.14,8.0,0.0,,480.0
+2026-06-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,366.96,8.0,0.0,,400.0
+2026-06-10,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.45,8.0,0.0,,36.0
+2026-06-10,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,105.38,8.0,0.0,,120.0
+2026-06-10,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,364.68,8.0,0.0,,350.0
+2026-06-10,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,71.26,8.0,0.0,,90.0
+2026-06-10,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,112.02,8.0,0.0,,120.0
+2026-06-10,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1326.53,8.0,0.0,,1200.0
+2026-06-10,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.96,8.0,0.0,,40.0
+2026-06-10,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,181.44,8.0,0.0,,180.0
+2026-06-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,504.07,8.0,0.0,,480.0
+2026-06-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,419.88,8.0,0.0,,400.0
+2026-06-11,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,25.45,8.0,0.0,,36.0
+2026-06-11,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,115.6,8.0,0.0,,120.0
+2026-06-11,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,342.79,8.0,0.0,,350.0
+2026-06-11,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,86.27,8.0,0.0,,90.0
+2026-06-11,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,95.12,8.0,0.0,,120.0
+2026-06-11,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1194.96,8.0,0.0,,1200.0
+2026-06-11,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.1,8.0,0.0,,40.0
+2026-06-11,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,179.97,8.0,0.0,,180.0
+2026-06-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,439.79,8.0,0.0,,480.0
+2026-06-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,0.0,0.0,8.0,quebra de equipamento,400.0
+2026-06-12,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,26.09,6.0,2.0,falta de material,36.0
+2026-06-12,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,109.52,8.0,0.0,,120.0
+2026-06-12,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,343.35,8.0,0.0,,350.0
+2026-06-12,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,84.98,8.0,0.0,,90.0
+2026-06-12,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,45.31,4.0,4.0,falta de material,120.0
+2026-06-12,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1188.94,8.0,0.0,,1200.0
+2026-06-12,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.85,8.0,0.0,,40.0
+2026-06-12,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,197.16,8.0,0.0,,180.0
+2026-06-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,463.17,8.0,0.0,,480.0
+2026-06-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,235.65,5.0,3.0,quebra de equipamento,400.0
+2026-06-15,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.67,8.0,0.0,,36.0
+2026-06-15,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,109.51,8.0,0.0,,120.0
+2026-06-15,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,332.52,8.0,0.0,,350.0
+2026-06-15,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,81.93,8.0,0.0,,90.0
+2026-06-15,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,116.1,8.0,0.0,,120.0
+2026-06-15,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1145.52,8.0,0.0,,1200.0
+2026-06-15,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,31.93,8.0,0.0,,40.0
+2026-06-15,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,156.28,8.0,0.0,,180.0
+2026-06-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,529.0,8.0,0.0,,480.0
+2026-06-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,375.41,8.0,0.0,,400.0
+2026-06-16,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.75,8.0,0.0,,36.0
+2026-06-16,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,135.69,8.0,0.0,,120.0
+2026-06-16,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,387.61,8.0,0.0,,350.0
+2026-06-16,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.85,8.0,0.0,,90.0
+2026-06-16,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,48.29,4.0,4.0,quebra de equipamento,120.0
+2026-06-16,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1318.47,8.0,0.0,,1200.0
+2026-06-16,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.04,8.0,0.0,,40.0
+2026-06-16,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,201.87,8.0,0.0,,180.0
+2026-06-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,451.09,8.0,0.0,,480.0
+2026-06-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,442.93,8.0,0.0,,400.0
+2026-06-17,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.59,8.0,0.0,,36.0
+2026-06-17,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,114.27,8.0,0.0,,120.0
+2026-06-17,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,342.26,8.0,0.0,,350.0
+2026-06-17,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,84.68,6.0,2.0,falta de material,90.0
+2026-06-17,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,109.13,8.0,0.0,,120.0
+2026-06-17,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1429.94,8.0,0.0,,1200.0
+2026-06-17,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.07,8.0,0.0,,40.0
+2026-06-17,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,176.83,8.0,0.0,,180.0
+2026-06-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,537.68,8.0,0.0,,480.0
+2026-06-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,409.03,8.0,0.0,,400.0
+2026-06-18,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,40.32,8.0,0.0,,36.0
+2026-06-18,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,119.5,8.0,0.0,,120.0
+2026-06-18,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,373.67,8.0,0.0,,350.0
+2026-06-18,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,98.37,8.0,0.0,,90.0
+2026-06-18,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,97.19,8.0,0.0,,120.0
+2026-06-18,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1424.13,8.0,0.0,,1200.0
+2026-06-18,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.87,8.0,0.0,,40.0
+2026-06-18,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,96.07,4.0,4.0,falta de material,180.0
+2026-06-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,497.08,8.0,0.0,,480.0
+2026-06-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,382.62,8.0,0.0,,400.0
+2026-06-19,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,25.29,6.0,2.0,quebra de equipamento,36.0
+2026-06-19,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,118.42,8.0,0.0,,120.0
+2026-06-19,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,154.68,4.0,4.0,falta de material,350.0
+2026-06-19,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.21,8.0,0.0,,90.0
+2026-06-19,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,102.15,8.0,0.0,,120.0
+2026-06-19,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1156.4,8.0,0.0,,1200.0
+2026-06-19,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.98,8.0,0.0,,40.0
+2026-06-19,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,162.12,8.0,0.0,,180.0
+2026-06-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,437.04,8.0,0.0,,480.0
+2026-06-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,355.68,8.0,0.0,,400.0
+2026-06-22,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,18.73,5.0,3.0,chuva,36.0
+2026-06-22,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,76.41,5.0,3.0,chuva,120.0
+2026-06-22,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,224.22,5.0,3.0,chuva,350.0
+2026-06-22,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,77.31,8.0,0.0,,90.0
+2026-06-22,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,82.3,8.0,0.0,,120.0
+2026-06-22,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1216.94,8.0,0.0,,1200.0
+2026-06-22,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,28.95,8.0,0.0,,40.0
+2026-06-22,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,195.79,8.0,0.0,,180.0
+2026-06-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,511.55,8.0,0.0,,480.0
+2026-06-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,352.7,6.0,2.0,falta de material,400.0
+2026-06-23,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.8,8.0,0.0,,36.0
+2026-06-23,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,134.03,8.0,0.0,,120.0
+2026-06-23,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,278.66,7.0,1.0,falta de material,350.0
+2026-06-23,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,101.79,8.0,0.0,,90.0
+2026-06-23,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,126.45,8.0,0.0,,120.0
+2026-06-23,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1404.29,8.0,0.0,,1200.0
+2026-06-23,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,32.99,8.0,0.0,,40.0
+2026-06-23,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,190.95,8.0,0.0,,180.0
+2026-06-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,475.4,8.0,0.0,,480.0
+2026-06-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,386.48,8.0,0.0,,400.0
+2026-06-24,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.79,8.0,0.0,,36.0
+2026-06-24,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,129.25,8.0,0.0,,120.0
+2026-06-24,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,376.84,8.0,0.0,,350.0
+2026-06-24,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,55.6,5.0,3.0,chuva,90.0
+2026-06-24,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,75.1,5.0,3.0,chuva,120.0
+2026-06-24,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,815.61,5.0,3.0,chuva,1200.0
+2026-06-24,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.25,8.0,0.0,,40.0
+2026-06-24,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,178.61,8.0,0.0,,180.0
+2026-06-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,493.33,8.0,0.0,,480.0
+2026-06-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,397.11,8.0,0.0,,400.0
+2026-06-25,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.73,8.0,0.0,,36.0
+2026-06-25,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,99.61,8.0,0.0,,120.0
+2026-06-25,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,391.35,8.0,0.0,,350.0
+2026-06-25,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,72.83,8.0,0.0,,90.0
+2026-06-25,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,98.74,8.0,0.0,,120.0
+2026-06-25,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1171.86,8.0,0.0,,1200.0
+2026-06-25,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.65,8.0,0.0,,40.0
+2026-06-25,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,,Aplicação de CBUQ,t,195.24,8.0,0.0,,180.0
+2026-06-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,455.26,8.0,0.0,,480.0
+2026-06-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,356.61,8.0,0.0,,400.0
+2026-06-26,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,28.5,8.0,0.0,,36.0
+2026-06-26,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,115.37,8.0,0.0,,120.0
+2026-06-26,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,387.79,8.0,0.0,,350.0
+2026-06-26,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,109.05,8.0,0.0,,90.0
+2026-06-26,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,118.39,8.0,0.0,,120.0
+2026-06-26,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1141.73,8.0,0.0,,1200.0
+2026-06-26,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.36,8.0,0.0,,40.0
+2026-06-26,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,217.69,8.0,0.0,,180.0
+2026-06-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,473.43,8.0,0.0,,480.0
+2026-06-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,341.9,8.0,0.0,,400.0
+2026-06-29,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.65,8.0,0.0,,36.0
+2026-06-29,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,62.01,4.0,4.0,quebra de equipamento,120.0
+2026-06-29,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,374.06,8.0,0.0,,350.0
+2026-06-29,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,90.51,8.0,0.0,,90.0
+2026-06-29,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,123.7,8.0,0.0,,120.0
+2026-06-29,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1448.76,8.0,0.0,,1200.0
+2026-06-29,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,31.77,8.0,0.0,,40.0
+2026-06-29,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,95.72,4.0,4.0,falta de material,180.0
+2026-06-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,506.88,8.0,0.0,,480.0
+2026-06-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,435.37,8.0,0.0,,400.0
+2026-06-30,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.62,8.0,0.0,,36.0
+2026-06-30,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,128.35,8.0,0.0,,120.0
+2026-06-30,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,367.74,8.0,0.0,,350.0
+2026-06-30,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.25,8.0,0.0,,90.0
+2026-06-30,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,128.99,8.0,0.0,,120.0
+2026-06-30,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1046.64,8.0,0.0,,1200.0
+2026-06-30,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.17,8.0,0.0,,40.0
+2026-06-30,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,214.42,8.0,0.0,,180.0
+2026-06-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,487.1,8.0,0.0,,480.0
+2026-06-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,449.29,8.0,0.0,,400.0
+2026-07-01,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.63,8.0,0.0,,36.0
+2026-07-01,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,115.23,8.0,0.0,,120.0
+2026-07-01,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,366.95,8.0,0.0,,350.0
+2026-07-01,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,103.83,8.0,0.0,,90.0
+2026-07-01,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,131.48,8.0,0.0,,120.0
+2026-07-01,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1336.04,8.0,0.0,,1200.0
+2026-07-01,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.62,8.0,0.0,,40.0
+2026-07-01,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,200.11,8.0,0.0,,180.0
+2026-07-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,487.89,8.0,0.0,,480.0
+2026-07-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,223.59,4.0,4.0,quebra de equipamento,400.0
+2026-07-02,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.74,8.0,0.0,,36.0
+2026-07-02,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,111.89,8.0,0.0,,120.0
+2026-07-02,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,346.39,8.0,0.0,,350.0
+2026-07-02,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,100.65,8.0,0.0,,90.0
+2026-07-02,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,-110.71,8.0,0.0,,120.0
+2026-07-02,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1184.55,8.0,0.0,,1200.0
+2026-07-02,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.6,8.0,0.0,,40.0
+2026-07-02,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,188.58,8.0,0.0,,180.0
+2026-07-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,452.44,8.0,0.0,,480.0
+2026-07-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,427.9,8.0,0.0,,400.0
+2026-07-03,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,37.31,8.0,0.0,,36.0
+2026-07-03,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,117.56,8.0,0.0,,120.0
+2026-07-03,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,405.33,8.0,0.0,,350.0
+2026-07-03,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,88.51,8.0,0.0,,90.0
+2026-07-03,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,107.8,8.0,0.0,,120.0
+2026-07-03,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1430.58,8.0,0.0,,1200.0
+2026-07-03,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,28.09,6.0,2.0,falta de material,40.0
+2026-07-03,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,174.92,8.0,0.0,,180.0
+2026-07-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,545.74,8.0,0.0,,480.0
+2026-07-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,444.43,8.0,0.0,,400.0
+2026-07-06,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.92,8.0,0.0,,36.0
+2026-07-06,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,117.17,8.0,0.0,,120.0
+2026-07-06,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,244.55,6.0,2.0,falta de material,350.0
+2026-07-06,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,23.09,2.0,6.0,chuva,90.0
+2026-07-06,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,29.02,2.0,6.0,chuva,120.0
+2026-07-06,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,360.22,2.0,6.0,chuva,1200.0
+2026-07-06,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,34.63,8.0,0.0,,40.0
+2026-07-06,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,182.6,8.0,0.0,,180.0
+2026-07-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,507.32,8.0,0.0,,480.0
+2026-07-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,465.57,8.0,0.0,,400.0
+2026-07-07,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.92,8.0,0.0,,36.0
+2026-07-07,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,128.91,8.0,0.0,,120.0
+2026-07-07,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,321.28,8.0,0.0,,350.0
+2026-07-07,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,81.88,8.0,0.0,,90.0
+2026-07-07,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,112.68,8.0,0.0,,120.0
+2026-07-07,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,990.25,8.0,0.0,,1200.0
+2026-07-07,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,14.45,4.0,4.0,chuva,40.0
+2026-07-07,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,87.85,4.0,4.0,chuva,180.0
+2026-07-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,277.91,4.0,4.0,chuva,480.0
+2026-07-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,181.71,4.0,4.0,chuva,400.0
+2026-07-08,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.73,8.0,0.0,,36.0
+2026-07-08,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,137.42,8.0,0.0,,120.0
+2026-07-08,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,341.22,8.0,0.0,,350.0
+2026-07-08,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,74.3,8.0,0.0,,90.0
+2026-07-08,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,107.08,8.0,0.0,,120.0
+2026-07-08,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1342.2,8.0,0.0,,1200.0
+2026-07-08,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,44.64,8.0,0.0,,40.0
+2026-07-08,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,154.95,8.0,0.0,,180.0
+2026-07-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,469.74,8.0,0.0,,480.0
+2026-07-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,436.06,8.0,0.0,,400.0
+2026-07-09,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,38.69,8.0,0.0,,36.0
+2026-07-09,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,114.11,8.0,0.0,,120.0
+2026-07-09,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,298.47,8.0,0.0,,350.0
+2026-07-09,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,94.9,8.0,0.0,,90.0
+2026-07-09,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.04,8.0,0.0,,120.0
+2026-07-09,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1044.62,8.0,0.0,,1200.0
+2026-07-09,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.17,8.0,0.0,,40.0
+2026-07-09,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,194.42,8.0,0.0,,180.0
+2026-07-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,587.11,8.0,0.0,,480.0
+2026-07-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,346.07,8.0,0.0,,400.0
+2026-07-10,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.37,8.0,0.0,,36.0
+2026-07-10,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,127.45,8.0,0.0,,120.0
+2026-07-10,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,372.06,8.0,0.0,,350.0
+2026-07-10,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,84.99,8.0,0.0,,90.0
+2026-07-10,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,109.19,8.0,0.0,,120.0
+2026-07-10,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1316.17,8.0,0.0,,1200.0
+2026-07-10,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,30.41,7.0,1.0,falta de material,40.0
+2026-07-10,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,183.52,8.0,0.0,,180.0
+2026-07-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,517.56,8.0,0.0,,480.0
+2026-07-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,386.75,8.0,0.0,,400.0
+2026-07-13,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.48,7.0,1.0,falta de material,36.0
+2026-07-13,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,100.44,8.0,0.0,,120.0
+2026-07-13,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,292.95,8.0,0.0,,350.0
+2026-07-13,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,98.21,8.0,0.0,,90.0
+2026-07-13,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,121.01,8.0,0.0,,120.0
+2026-07-13,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1196.91,8.0,0.0,,1200.0
+2026-07-13,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,31.89,7.0,1.0,falta de material,40.0
+2026-07-13,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,174.43,8.0,0.0,,180.0
+2026-07-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,503.71,8.0,0.0,,480.0
+2026-07-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,394.08,8.0,0.0,,400.0
+2026-07-14,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.79,8.0,0.0,,36.0
+2026-07-14,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,110.28,8.0,0.0,,120.0
+2026-07-14,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,379.76,8.0,0.0,,350.0
+2026-07-14,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,87.22,8.0,0.0,,90.0
+2026-07-14,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,95.37,8.0,0.0,,120.0
+2026-07-14,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1214.84,8.0,0.0,,1200.0
+2026-07-14,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,28.93,6.0,2.0,falta de material,40.0
+2026-07-14,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,210.39,8.0,0.0,,180.0
+2026-07-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,515.14,8.0,0.0,,480.0
+2026-07-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,301.68,6.0,2.0,quebra de equipamento,400.0
+2026-07-15,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.0,8.0,0.0,,36.0
+2026-07-15,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,118.98,8.0,0.0,,120.0
+2026-07-15,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,353.51,8.0,0.0,,350.0
+2026-07-15,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,79.4,8.0,0.0,,90.0
+2026-07-15,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,107.48,7.0,1.0,falta de material,120.0
+2026-07-15,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1046.2,8.0,0.0,,1200.0
+2026-07-15,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.42,8.0,0.0,,40.0
+2026-07-15,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,188.99,8.0,0.0,,180.0
+2026-07-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,518.54,8.0,0.0,,480.0
+2026-07-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,373.52,8.0,0.0,,400.0
+2026-07-16,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.79,8.0,0.0,,36.0
+2026-07-16,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,118.02,8.0,0.0,,120.0
+2026-07-16,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,381.77,8.0,0.0,,350.0
+2026-07-16,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,98.29,8.0,0.0,,90.0
+2026-07-16,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,121.82,8.0,0.0,,120.0
+2026-07-16,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1007.13,8.0,0.0,,1200.0
+2026-07-16,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,30.34,8.0,0.0,,40.0
+2026-07-16,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,193.56,8.0,0.0,,180.0
+2026-07-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,568.99,8.0,0.0,,480.0
+2026-07-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,382.72,8.0,0.0,,400.0
+2026-07-17,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.5,8.0,0.0,,36.0
+2026-07-17,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,137.31,8.0,0.0,,120.0
+2026-07-17,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,388.45,8.0,0.0,,350.0
+2026-07-17,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,98.54,8.0,0.0,,90.0
+2026-07-17,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,103.06,8.0,0.0,,120.0
+2026-07-17,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1182.1,6.0,2.0,falta de material,1200.0
+2026-07-17,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,41.58,8.0,0.0,,40.0
+2026-07-17,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,168.21,8.0,0.0,,180.0
+2026-07-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,419.92,8.0,0.0,,480.0
+2026-07-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,379.12,8.0,0.0,,400.0
+2026-07-20,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.45,8.0,0.0,,36.0
+2026-07-20,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,103.54,8.0,0.0,,120.0
+2026-07-20,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,356.47,8.0,0.0,,350.0
+2026-07-20,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,93.37,8.0,0.0,,90.0
+2026-07-20,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,77.85,6.0,2.0,falta de material,120.0
+2026-07-20,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1526.42,8.0,0.0,,1200.0
+2026-07-20,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.04,8.0,0.0,,40.0
+2026-07-20,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,203.57,8.0,0.0,,180.0
+2026-07-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,554.4,8.0,0.0,,480.0
+2026-07-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,460.36,8.0,0.0,,400.0
+2026-07-21,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.7,8.0,0.0,,36.0
+2026-07-21,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,61.72,4.0,4.0,quebra de equipamento,120.0
+2026-07-21,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,320.41,8.0,0.0,,350.0
+2026-07-21,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,70.29,5.0,3.0,chuva,90.0
+2026-07-21,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,72.47,5.0,3.0,chuva,120.0
+2026-07-21,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,674.88,5.0,3.0,chuva,1200.0
+2026-07-21,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.49,8.0,0.0,,40.0
+2026-07-21,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,202.12,8.0,0.0,,180.0
+2026-07-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,437.56,8.0,0.0,,480.0
+2026-07-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,384.53,8.0,0.0,,400.0
+2026-07-22,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.35,8.0,0.0,,36.0
+2026-07-22,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,140.85,8.0,0.0,,120.0
+2026-07-22,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,321.21,8.0,0.0,,350.0
+2026-07-22,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,103.05,8.0,0.0,,90.0
+2026-07-22,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,109.16,8.0,0.0,,120.0
+2026-07-22,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1177.12,8.0,0.0,,1200.0
+2026-07-22,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.92,8.0,0.0,,40.0
+2026-07-22,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,174.86,8.0,0.0,,180.0
+2026-07-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,437.87,8.0,0.0,,480.0
+2026-07-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,451.24,8.0,0.0,,400.0
+2026-07-23,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.27,8.0,0.0,,36.0
+2026-07-23,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,136.55,8.0,0.0,,120.0
+2026-07-23,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,327.51,8.0,0.0,,350.0
+2026-07-23,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,106.16,8.0,0.0,,90.0
+2026-07-23,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.38,8.0,0.0,,120.0
+2026-07-23,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1192.92,8.0,0.0,,1200.0
+2026-07-23,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.32,8.0,0.0,,40.0
+2026-07-23,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,193.72,8.0,0.0,,180.0
+2026-07-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,347.73,6.0,2.0,falta de material,480.0
+2026-07-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,-415.86,8.0,0.0,,400.0
+2026-07-24,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,37.64,8.0,0.0,,36.0
+2026-07-24,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,112.55,8.0,0.0,,120.0
+2026-07-24,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,337.66,8.0,0.0,,350.0
+2026-07-24,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.84,8.0,0.0,,90.0
+2026-07-24,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,94.02,8.0,0.0,,120.0
+2026-07-24,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1342.81,8.0,0.0,,1200.0
+2026-07-24,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,34.7,8.0,0.0,,40.0
+2026-07-24,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,146.19,6.0,2.0,falta de material,180.0
+2026-07-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,466.68,8.0,0.0,,480.0
+2026-07-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,330.0,8.0,0.0,,400.0
+2026-07-27,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,0.0,0.0,8.0,chuva,36.0
+2026-07-27,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,120.0
+2026-07-27,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,0.0,0.0,8.0,chuva,350.0
+2026-07-27,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,91.4,8.0,0.0,,90.0
+2026-07-27,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,125.73,8.0,0.0,,120.0
+2026-07-27,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1276.11,8.0,0.0,,1200.0
+2026-07-27,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.21,8.0,0.0,,40.0
+2026-07-27,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,185.23,8.0,0.0,,180.0
+2026-07-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,507.55,8.0,0.0,,480.0
+2026-07-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,402.6,8.0,0.0,,400.0
+2026-07-28,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,30.33,8.0,0.0,,36.0
+2026-07-28,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,128.3,8.0,0.0,,120.0
+2026-07-28,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,368.88,8.0,0.0,,350.0
+2026-07-28,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,85.75,8.0,0.0,,90.0
+2026-07-28,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.83,8.0,0.0,,120.0
+2026-07-28,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1251.68,8.0,0.0,,1200.0
+2026-07-28,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.84,8.0,0.0,,40.0
+2026-07-28,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,191.8,8.0,0.0,,180.0
+2026-07-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,489.8,8.0,0.0,,480.0
+2026-07-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,362.85,8.0,0.0,,400.0
+2026-07-29,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.88,8.0,0.0,,36.0
+2026-07-29,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,129.0,8.0,0.0,,120.0
+2026-07-29,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,377.19,8.0,0.0,,350.0
+2026-07-29,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,100.09,8.0,0.0,,90.0
+2026-07-29,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,91.04,8.0,0.0,,120.0
+2026-07-29,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1172.72,8.0,0.0,,1200.0
+2026-07-29,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.12,8.0,0.0,,40.0
+2026-07-29,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,150.33,8.0,0.0,,180.0
+2026-07-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,537.75,8.0,0.0,,480.0
+2026-07-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,483.24,8.0,0.0,,400.0
+2026-07-30,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.83,8.0,0.0,,36.0
+2026-07-30,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,132.65,8.0,0.0,,120.0
+2026-07-30,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,160.37,4.0,4.0,falta de material,350.0
+2026-07-30,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,89.76,8.0,0.0,,90.0
+2026-07-30,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,108.37,8.0,0.0,,120.0
+2026-07-30,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1065.18,8.0,0.0,,1200.0
+2026-07-30,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,25.41,6.0,2.0,chuva,40.0
+2026-07-30,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,118.42,6.0,2.0,chuva,180.0
+2026-07-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,312.4,6.0,2.0,chuva,480.0
+2026-07-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,257.2,6.0,2.0,chuva,400.0
+2026-07-31,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,30.0,8.0,0.0,,36.0
+2026-07-31,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,136.62,8.0,0.0,,120.0
+2026-07-31,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,340.32,8.0,0.0,,350.0
+2026-07-31,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,90.45,8.0,0.0,,90.0
+2026-07-31,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,111.9,8.0,0.0,,120.0
+2026-07-31,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1271.73,8.0,0.0,,1200.0
+2026-07-31,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.38,8.0,0.0,,40.0
+2026-07-31,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,179.13,8.0,0.0,,180.0
+2026-07-31,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,509.7,8.0,0.0,,480.0
+2026-07-31,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,301.44,8.0,0.0,,400.0
+2026-08-03,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.35,8.0,0.0,,36.0
+2026-08-03,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,149.29,8.0,0.0,,120.0
+2026-08-03,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,373.07,8.0,0.0,,350.0
+2026-08-03,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,103.8,8.0,0.0,,90.0
+2026-08-03,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,102.46,8.0,0.0,,120.0
+2026-08-03,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1396.36,8.0,0.0,,1200.0
+2026-08-03,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.82,8.0,0.0,,40.0
+2026-08-03,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,138.47,6.0,2.0,quebra de equipamento,180.0
+2026-08-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,502.86,8.0,0.0,,480.0
+2026-08-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,300.74,6.0,2.0,falta de material,400.0
+2026-08-04,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.94,8.0,0.0,,36.0
+2026-08-04,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,135.77,8.0,0.0,,120.0
+2026-08-04,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,403.3,8.0,0.0,,350.0
+2026-08-04,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,96.11,8.0,0.0,,90.0
+2026-08-04,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,116.37,8.0,0.0,,120.0
+2026-08-04,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1213.06,8.0,0.0,,1200.0
+2026-08-04,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,28.21,8.0,0.0,,40.0
+2026-08-04,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,163.63,8.0,0.0,,180.0
+2026-08-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,482.81,8.0,0.0,,480.0
+2026-08-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,318.39,6.0,2.0,quebra de equipamento,400.0
+2026-08-05,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,0.0,0.0,8.0,chuva,36.0
+2026-08-05,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,120.0
+2026-08-05,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,0.0,0.0,8.0,chuva,350.0
+2026-08-05,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,85.63,8.0,0.0,,90.0
+2026-08-05,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,120.35,8.0,0.0,,120.0
+2026-08-05,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1354.22,8.0,0.0,,1200.0
+2026-08-05,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,10.42,2.0,6.0,chuva,40.0
+2026-08-05,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,52.12,2.0,6.0,chuva,180.0
+2026-08-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,120.47,2.0,6.0,chuva,480.0
+2026-08-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,99.94,2.0,6.0,chuva,400.0
+2026-08-06,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,0.0,0.0,8.0,chuva,36.0
+2026-08-06,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,120.0
+2026-08-06,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,0.0,0.0,8.0,chuva,350.0
+2026-08-06,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,82.63,8.0,0.0,,90.0
+2026-08-06,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,107.07,8.0,0.0,,120.0
+2026-08-06,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1269.38,8.0,0.0,,1200.0
+2026-08-06,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,0.0,0.0,8.0,chuva,40.0
+2026-08-06,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,180.0
+2026-08-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,0.0,0.0,8.0,chuva,480.0
+2026-08-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,,Compactação de aterro,m³,0.0,0.0,8.0,chuva,400.0
+2026-08-07,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,41.06,8.0,0.0,,36.0
+2026-08-07,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,131.65,8.0,0.0,,120.0
+2026-08-07,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,406.48,8.0,0.0,,350.0
+2026-08-07,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.14,8.0,0.0,,90.0
+2026-08-07,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,128.11,8.0,0.0,,120.0
+2026-08-07,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,-1284.71,8.0,0.0,,1200.0
+2026-08-07,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.73,7.0,1.0,falta de material,40.0
+2026-08-07,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,162.01,8.0,0.0,,180.0
+2026-08-07,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,162.01,8.0,0.0,,180.0
+2026-08-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,451.95,8.0,0.0,,480.0
+2026-08-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,423.5,8.0,0.0,,400.0
+2026-08-10,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,21.62,5.0,3.0,chuva,36.0
+2026-08-10,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,78.78,5.0,3.0,chuva,120.0
+2026-08-10,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,236.16,5.0,3.0,chuva,350.0
+2026-08-10,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,93.41,8.0,0.0,,90.0
+2026-08-10,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,108.35,8.0,0.0,,120.0
+2026-08-10,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1201.99,8.0,0.0,,1200.0
+2026-08-10,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.1,8.0,0.0,,40.0
+2026-08-10,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,,Aplicação de CBUQ,t,175.7,8.0,0.0,,180.0
+2026-08-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,542.04,8.0,0.0,,480.0
+2026-08-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,278.3,6.0,2.0,falta de material,400.0
+2026-08-11,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,42.09,8.0,0.0,,36.0
+2026-08-11,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,135.47,8.0,0.0,,120.0
+2026-08-11,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,375.1,8.0,0.0,,350.0
+2026-08-11,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.77,8.0,0.0,,90.0
+2026-08-11,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,113.02,8.0,0.0,,120.0
+2026-08-11,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1225.84,8.0,0.0,,1200.0
+2026-08-11,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.21,8.0,0.0,,40.0
+2026-08-11,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,181.77,8.0,0.0,,180.0
+2026-08-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,561.5,8.0,0.0,,480.0
+2026-08-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,334.11,8.0,0.0,,400.0
+2026-08-12,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.18,8.0,0.0,,36.0
+2026-08-12,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,133.76,8.0,0.0,,120.0
+2026-08-12,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,412.92,8.0,0.0,,350.0
+2026-08-12,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,412.92,8.0,0.0,,350.0
+2026-08-12,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,82.26,8.0,0.0,,90.0
+2026-08-12,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,123.07,8.0,0.0,,120.0
+2026-08-12,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1134.13,8.0,0.0,,1200.0
+2026-08-12,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.03,8.0,0.0,,40.0
+2026-08-12,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,208.23,8.0,0.0,,180.0
+2026-08-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,592.77,8.0,0.0,,480.0
+2026-08-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,394.72,8.0,0.0,,400.0
+2026-08-13,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.3,8.0,0.0,,36.0
+2026-08-13,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,155.25,8.0,0.0,,120.0
+2026-08-13,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,213.94,5.0,3.0,quebra de equipamento,350.0
+2026-08-13,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,73.06,8.0,0.0,,90.0
+2026-08-13,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,124.6,8.0,0.0,,120.0
+2026-08-13,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1020.81,8.0,0.0,,1200.0
+2026-08-13,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,43.93,8.0,0.0,,40.0
+2026-08-13,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,179.38,8.0,0.0,,180.0
+2026-08-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,454.66,8.0,0.0,,480.0
+2026-08-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,310.74,8.0,0.0,,400.0
+2026-08-14,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,23.31,5.0,3.0,chuva,36.0
+2026-08-14,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,74.56,5.0,3.0,chuva,120.0
+2026-08-14,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,258.29,5.0,3.0,chuva,350.0
+2026-08-14,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,98.65,8.0,0.0,,90.0
+2026-08-14,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,107.62,8.0,0.0,,120.0
+2026-08-14,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1499.9,8.0,0.0,,1200.0
+2026-08-14,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.71,8.0,0.0,,40.0
+2026-08-14,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,199.64,8.0,0.0,,180.0
+2026-08-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,513.25,8.0,0.0,,480.0
+2026-08-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,380.85,8.0,0.0,,400.0
+2026-08-17,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,18.6,4.0,4.0,quebra de equipamento,36.0
+2026-08-17,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,139.86,8.0,0.0,,120.0
+2026-08-17,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,353.65,8.0,0.0,,350.0
+2026-08-17,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,81.44,8.0,0.0,,90.0
+2026-08-17,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,102.93,8.0,0.0,,120.0
+2026-08-17,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1280.91,8.0,0.0,,1200.0
+2026-08-17,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.17,8.0,0.0,,40.0
+2026-08-17,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,198.92,8.0,0.0,,180.0
+2026-08-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,624.84,8.0,0.0,,480.0
+2026-08-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,448.18,8.0,0.0,,400.0
+2026-08-18,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.54,8.0,0.0,,36.0
+2026-08-18,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,95.01,8.0,0.0,,120.0
+2026-08-18,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,367.11,8.0,0.0,,350.0
+2026-08-18,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,91.06,8.0,0.0,,90.0
+2026-08-18,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,105.03,7.0,1.0,,120.0
+2026-08-18,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1163.58,8.0,0.0,,1200.0
+2026-08-18,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.47,8.0,0.0,,40.0
+2026-08-18,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,97.45,4.0,4.0,falta de material,180.0
+2026-08-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,453.76,8.0,0.0,,480.0
+2026-08-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,416.01,8.0,0.0,,400.0
+2026-08-19,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,38.56,8.0,0.0,,36.0
+2026-08-19,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,117.32,8.0,0.0,,120.0
+2026-08-19,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,416.52,8.0,0.0,,350.0
+2026-08-19,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,88.5,8.0,0.0,,90.0
+2026-08-19,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,98.77,8.0,0.0,,120.0
+2026-08-19,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1097.39,8.0,0.0,,1200.0
+2026-08-19,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,34.15,8.0,0.0,,40.0
+2026-08-19,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,213.64,8.0,0.0,,180.0
+2026-08-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,405.16,8.0,0.0,,480.0
+2026-08-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,0.0,0.0,8.0,quebra de equipamento,400.0
+2026-08-20,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,39.49,8.0,0.0,,36.0
+2026-08-20,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,54.11,4.0,4.0,falta de material,120.0
+2026-08-20,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,346.04,8.0,0.0,,350.0
+2026-08-20,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,113.26,8.0,0.0,,90.0
+2026-08-20,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,88.4,8.0,0.0,,120.0
+2026-08-20,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1213.75,8.0,0.0,,1200.0
+2026-08-20,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.71,8.0,0.0,,40.0
+2026-08-20,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,196.74,8.0,0.0,,180.0
+2026-08-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,469.04,8.0,0.0,,480.0
+2026-08-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,409.05,8.0,0.0,,400.0
+2026-08-21,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,39.88,8.0,0.0,,36.0
+2026-08-21,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,56.55,4.0,4.0,falta de material,120.0
+2026-08-21,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,272.19,8.0,0.0,,350.0
+2026-08-21,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,96.39,8.0,0.0,,90.0
+2026-08-21,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,89.63,8.0,0.0,,120.0
+2026-08-21,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1307.97,8.0,0.0,,1200.0
+2026-08-21,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.53,8.0,0.0,,40.0
+2026-08-21,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,218.62,8.0,0.0,,180.0
+2026-08-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,256.55,4.0,4.0,quebra de equipamento,480.0
+2026-08-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,365.02,8.0,0.0,,400.0
+2026-08-24,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.46,8.0,0.0,,36.0
+2026-08-24,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,129.92,8.0,0.0,,120.0
+2026-08-24,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,304.82,8.0,0.0,,350.0
+2026-08-24,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,92.19,8.0,0.0,,90.0
+2026-08-24,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,97.8,8.0,0.0,,120.0
+2026-08-24,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1200.92,8.0,0.0,,1200.0
+2026-08-24,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.47,8.0,0.0,,40.0
+2026-08-24,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,192.85,8.0,0.0,,180.0
+2026-08-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,565.63,8.0,0.0,,480.0
+2026-08-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,449.04,8.0,0.0,,400.0
+2026-08-25,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.7,8.0,0.0,,36.0
+2026-08-25,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,130.18,8.0,0.0,,120.0
+2026-08-25,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,358.38,8.0,0.0,,350.0
+2026-08-25,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,100.23,8.0,0.0,,90.0
+2026-08-25,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,110.09,8.0,0.0,,120.0
+2026-08-25,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1373.78,8.0,0.0,,1200.0
+2026-08-25,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.91,8.0,0.0,,40.0
+2026-08-25,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,209.58,8.0,0.0,,180.0
+2026-08-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,518.44,8.0,0.0,,480.0
+2026-08-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,416.99,8.0,0.0,,400.0
+2026-08-26,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.35,8.0,0.0,,36.0
+2026-08-26,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,113.77,8.0,0.0,,120.0
+2026-08-26,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,344.09,8.0,0.0,,350.0
+2026-08-26,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,101.47,8.0,0.0,,90.0
+2026-08-26,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,134.5,8.0,0.0,,120.0
+2026-08-26,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1361.7,8.0,0.0,,1200.0
+2026-08-26,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.4,8.0,0.0,,40.0
+2026-08-26,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,191.82,8.0,0.0,,180.0
+2026-08-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,508.28,8.0,0.0,,480.0
+2026-08-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,382.07,8.0,0.0,,400.0
+2026-08-27,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,37.77,8.0,0.0,,36.0
+2026-08-27,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,128.6,8.0,0.0,,120.0
+2026-08-27,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,334.89,8.0,0.0,,350.0
+2026-08-27,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,93.41,8.0,0.0,,90.0
+2026-08-27,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,121.41,8.0,0.0,,120.0
+2026-08-27,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1428.03,8.0,0.0,,1200.0
+2026-08-27,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.0,8.0,0.0,,40.0
+2026-08-27,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,182.23,8.0,0.0,,180.0
+2026-08-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,523.6,8.0,0.0,,480.0
+2026-08-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,471.77,8.0,0.0,,400.0
+2026-08-28,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.4,8.0,0.0,,36.0
+2026-08-28,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,110.64,8.0,0.0,,120.0
+2026-08-28,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,274.6,8.0,0.0,,350.0
+2026-08-28,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,79.61,8.0,0.0,,90.0
+2026-08-28,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,118.17,8.0,0.0,,120.0
+2026-08-28,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1019.19,8.0,0.0,,1200.0
+2026-08-28,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.11,8.0,0.0,,40.0
+2026-08-28,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,188.96,8.0,0.0,,180.0
+2026-08-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,470.52,8.0,0.0,,480.0
+2026-08-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,389.23,8.0,0.0,,400.0
+2026-08-31,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,29.44,8.0,0.0,,36.0
+2026-08-31,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,113.91,8.0,0.0,,120.0
+2026-08-31,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,408.84,8.0,0.0,,350.0
+2026-08-31,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,0.0,0.0,8.0,chuva,90.0
+2026-08-31,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,0.0,0.0,8.0,chuva,120.0
+2026-08-31,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,0.0,0.0,8.0,chuva,1200.0
+2026-08-31,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.49,8.0,0.0,,40.0
+2026-08-31,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,186.72,8.0,0.0,,180.0
+2026-08-31,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,347.71,6.0,2.0,quebra de equipamento,480.0
+2026-08-31,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,399.37,8.0,0.0,,400.0
+2026-09-01,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,28.0,8.0,0.0,,36.0
+2026-09-01,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,quebra de equipamento,120.0
+2026-09-01,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,415.8,8.0,0.0,,350.0
+2026-09-01,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,95.72,8.0,0.0,,90.0
+2026-09-01,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,110.37,8.0,0.0,,120.0
+2026-09-01,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1335.67,8.0,0.0,,1200.0
+2026-09-01,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.72,8.0,0.0,,40.0
+2026-09-01,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,142.69,8.0,0.0,,180.0
+2026-09-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,562.27,8.0,0.0,,480.0
+2026-09-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,382.1,8.0,0.0,,400.0
+2026-09-02,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.34,8.0,0.0,,36.0
+2026-09-02,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,109.22,8.0,0.0,,120.0
+2026-09-02,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,-305.2,8.0,0.0,,350.0
+2026-09-02,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,101.29,8.0,0.0,,90.0
+2026-09-02,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,98.97,8.0,0.0,,120.0
+2026-09-02,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1123.41,8.0,0.0,,1200.0
+2026-09-02,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.72,8.0,0.0,,40.0
+2026-09-02,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,218.29,8.0,0.0,,180.0
+2026-09-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,595.07,8.0,0.0,,480.0
+2026-09-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,359.17,8.0,0.0,,400.0
+2026-09-03,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.1,8.0,0.0,,36.0
+2026-09-03,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,124.96,8.0,0.0,,120.0
+2026-09-03,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,299.66,8.0,0.0,,350.0
+2026-09-03,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,82.48,8.0,0.0,,90.0
+2026-09-03,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,111.86,8.0,0.0,,120.0
+2026-09-03,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1212.73,8.0,0.0,,1200.0
+2026-09-03,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.69,8.0,0.0,,40.0
+2026-09-03,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,178.21,8.0,0.0,,180.0
+2026-09-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,474.97,8.0,0.0,,480.0
+2026-09-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,341.78,8.0,0.0,,400.0
+2026-09-04,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,25.47,6.0,2.0,chuva,36.0
+2026-09-04,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,96.41,6.0,2.0,chuva,120.0
+2026-09-04,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,271.89,6.0,2.0,chuva,350.0
+2026-09-04,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,52.82,4.0,4.0,chuva,90.0
+2026-09-04,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,57.94,4.0,4.0,chuva,120.0
+2026-09-04,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,482.72,4.0,4.0,chuva,1200.0
+2026-09-04,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,22.95,6.0,2.0,falta de material,40.0
+2026-09-04,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,202.34,8.0,0.0,,180.0
+2026-09-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,467.35,8.0,0.0,,480.0
+2026-09-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,321.16,7.0,1.0,falta de material,400.0
+2026-09-07,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,37.22,8.0,0.0,,36.0
+2026-09-07,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,130.95,8.0,0.0,,120.0
+2026-09-07,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,346.46,8.0,0.0,,350.0
+2026-09-07,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,103.3,8.0,0.0,,90.0
+2026-09-07,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,93.85,8.0,0.0,,120.0
+2026-09-07,Loteamento Jardim Esperança,Quadras 1-6,TER-03,,Regularização de subleito,m²,1152.82,8.0,0.0,,1200.0
+2026-09-07,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,21.14,5.0,3.0,chuva,40.0
+2026-09-07,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,122.74,5.0,3.0,chuva,180.0
+2026-09-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,317.29,5.0,3.0,chuva,480.0
+2026-09-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,210.12,5.0,3.0,chuva,400.0
+2026-09-08,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.01,8.0,0.0,,36.0
+2026-09-08,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,122.69,8.0,0.0,,120.0
+2026-09-08,Galpão Logístico Queimados,Piso industrial,PIS-01,,Execução de piso,m²,330.21,8.0,0.0,,350.0
+2026-09-08,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.97,8.0,0.0,,90.0
+2026-09-08,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,110.05,8.0,0.0,,120.0
+2026-09-08,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1068.08,8.0,0.0,,1200.0
+2026-09-08,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,34.52,8.0,0.0,,40.0
+2026-09-08,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,188.6,8.0,0.0,,180.0
+2026-09-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,507.99,8.0,0.0,,480.0
+2026-09-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,448.89,8.0,0.0,,400.0
+2026-09-09,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,28.06,8.0,0.0,,36.0
+2026-09-09,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,119.72,8.0,0.0,,120.0
+2026-09-09,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,314.66,8.0,0.0,,350.0
+2026-09-09,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,105.09,8.0,0.0,,90.0
+2026-09-09,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,100.04,8.0,0.0,,120.0
+2026-09-09,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1269.59,8.0,0.0,,1200.0
+2026-09-09,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,24.73,6.0,2.0,chuva,40.0
+2026-09-09,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,160.21,6.0,2.0,chuva,180.0
+2026-09-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,352.16,6.0,2.0,chuva,480.0
+2026-09-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,281.9,6.0,2.0,chuva,400.0
+2026-09-10,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.74,8.0,0.0,,36.0
+2026-09-10,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,121.8,8.0,0.0,,120.0
+2026-09-10,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,407.61,8.0,0.0,,350.0
+2026-09-10,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,92.35,8.0,0.0,,90.0
+2026-09-10,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,117.69,8.0,0.0,,120.0
+2026-09-10,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1201.27,8.0,0.0,,1200.0
+2026-09-10,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,32.7,8.0,0.0,,40.0
+2026-09-10,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,182.62,8.0,0.0,,180.0
+2026-09-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,622.45,8.0,0.0,,480.0
+2026-09-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,316.08,8.0,0.0,,400.0
+2026-09-11,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.53,8.0,0.0,,36.0
+2026-09-11,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,96.9,8.0,0.0,,120.0
+2026-09-11,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,327.33,8.0,0.0,,350.0
+2026-09-11,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,99.42,8.0,0.0,,90.0
+2026-09-11,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,112.88,8.0,0.0,,120.0
+2026-09-11,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1208.71,8.0,0.0,,1200.0
+2026-09-11,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,9.36,2.0,6.0,chuva,40.0
+2026-09-11,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,56.65,2.0,6.0,chuva,180.0
+2026-09-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,105.47,2.0,6.0,chuva,480.0
+2026-09-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,104.85,2.0,6.0,chuva,400.0
+2026-09-14,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.44,8.0,0.0,,36.0
+2026-09-14,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,121.16,8.0,0.0,,120.0
+2026-09-14,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,328.28,8.0,0.0,,350.0
+2026-09-14,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,101.59,8.0,0.0,,90.0
+2026-09-14,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,88.85,6.0,2.0,falta de material,120.0
+2026-09-14,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1280.18,8.0,0.0,,1200.0
+2026-09-14,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,43.6,8.0,0.0,,40.0
+2026-09-14,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,191.09,8.0,0.0,,180.0
+2026-09-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,526.52,8.0,0.0,,480.0
+2026-09-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,342.19,8.0,0.0,,400.0
+2026-09-15,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,0.0,0.0,8.0,chuva,36.0
+2026-09-15,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,120.0
+2026-09-15,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,0.0,0.0,8.0,chuva,350.0
+2026-09-15,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,41.44,4.0,4.0,falta de material,90.0
+2026-09-15,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,129.81,8.0,0.0,,120.0
+2026-09-15,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1380.37,8.0,0.0,,1200.0
+2026-09-15,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.61,8.0,0.0,,40.0
+2026-09-15,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,191.34,8.0,0.0,,180.0
+2026-09-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,441.25,8.0,0.0,,480.0
+2026-09-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,404.52,8.0,0.0,,400.0
+2026-09-16,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.39,8.0,0.0,,36.0
+2026-09-16,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,112.33,8.0,0.0,,120.0
+2026-09-16,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,334.74,8.0,0.0,,350.0
+2026-09-16,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,103.59,8.0,0.0,,90.0
+2026-09-16,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,124.15,8.0,0.0,,120.0
+2026-09-16,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1237.89,8.0,0.0,,1200.0
+2026-09-16,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,34.88,8.0,0.0,,40.0
+2026-09-16,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,157.63,8.0,0.0,,180.0
+2026-09-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,451.24,8.0,0.0,,480.0
+2026-09-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,388.8,8.0,0.0,,400.0
+2026-09-17,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.98,8.0,0.0,,36.0
+2026-09-17,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,128.33,8.0,0.0,,120.0
+2026-09-17,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,340.27,8.0,0.0,,350.0
+2026-09-17,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,80.31,8.0,0.0,,90.0
+2026-09-17,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,84.96,8.0,0.0,,120.0
+2026-09-17,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1057.58,8.0,0.0,,1200.0
+2026-09-17,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.22,8.0,0.0,,40.0
+2026-09-17,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,194.57,8.0,0.0,,180.0
+2026-09-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,509.51,8.0,0.0,,480.0
+2026-09-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,340.38,8.0,0.0,,400.0
+2026-09-18,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.07,8.0,0.0,,36.0
+2026-09-18,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,125.96,8.0,0.0,,120.0
+2026-09-18,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,393.1,8.0,0.0,,350.0
+2026-09-18,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,106.42,8.0,0.0,,90.0
+2026-09-18,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,104.23,8.0,0.0,,120.0
+2026-09-18,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1385.02,8.0,0.0,,1200.0
+2026-09-18,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,-34.96,8.0,0.0,,40.0
+2026-09-18,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,178.2,8.0,0.0,,180.0
+2026-09-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,487.72,8.0,0.0,,480.0
+2026-09-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,416.5,8.0,0.0,,400.0
+2026-09-21,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.33,8.0,0.0,,36.0
+2026-09-21,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,123.1,8.0,0.0,,120.0
+2026-09-21,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,367.78,8.0,0.0,,350.0
+2026-09-21,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,101.5,8.0,0.0,,90.0
+2026-09-21,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,116.35,8.0,0.0,,120.0
+2026-09-21,Loteamento Jardim Esperança,Quadras 1-6,TER-03,,Regularização de subleito,m²,1210.68,8.0,0.0,,1200.0
+2026-09-21,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.3,8.0,0.0,,40.0
+2026-09-21,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,193.9,8.0,0.0,,180.0
+2026-09-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,535.22,8.0,0.0,,480.0
+2026-09-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,374.01,8.0,0.0,,400.0
+2026-09-22,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,39.34,8.0,0.0,,36.0
+2026-09-22,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,143.27,8.0,0.0,,120.0
+2026-09-22,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,298.39,8.0,0.0,,350.0
+2026-09-22,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,87.83,8.0,0.0,,90.0
+2026-09-22,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,132.14,8.0,0.0,,120.0
+2026-09-22,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1103.58,8.0,0.0,,1200.0
+2026-09-22,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.9,8.0,0.0,,40.0
+2026-09-22,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,184.22,8.0,0.0,,180.0
+2026-09-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,457.19,8.0,0.0,,480.0
+2026-09-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,354.23,8.0,0.0,,400.0
+2026-09-23,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.66,8.0,0.0,,36.0
+2026-09-23,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,120.75,8.0,0.0,,120.0
+2026-09-23,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,428.15,8.0,0.0,,350.0
+2026-09-23,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,95.68,8.0,0.0,,90.0
+2026-09-23,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,111.0,8.0,0.0,,120.0
+2026-09-23,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1274.96,8.0,0.0,,1200.0
+2026-09-23,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,20.91,5.0,3.0,chuva,40.0
+2026-09-23,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,106.03,5.0,3.0,chuva,180.0
+2026-09-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,308.23,5.0,3.0,chuva,480.0
+2026-09-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,270.7,5.0,3.0,chuva,400.0
+2026-09-24,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.54,8.0,0.0,,36.0
+2026-09-24,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,123.37,8.0,0.0,,120.0
+2026-09-24,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,379.52,8.0,0.0,,350.0
+2026-09-24,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,91.75,8.0,0.0,,90.0
+2026-09-24,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,116.08,8.0,0.0,,120.0
+2026-09-24,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1039.73,8.0,0.0,,1200.0
+2026-09-24,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,31.05,8.0,0.0,,40.0
+2026-09-24,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,138.03,7.0,1.0,,180.0
+2026-09-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,528.12,8.0,0.0,,480.0
+2026-09-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,219.64,5.0,3.0,quebra de equipamento,400.0
+2026-09-25,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.41,8.0,0.0,,36.0
+2026-09-25,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,129.28,8.0,0.0,,120.0
+2026-09-25,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,301.61,8.0,0.0,,350.0
+2026-09-25,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,89.32,8.0,0.0,,90.0
+2026-09-25,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,104.84,8.0,0.0,,120.0
+2026-09-25,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1173.31,8.0,0.0,,1200.0
+2026-09-25,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,42.18,8.0,0.0,,40.0
+2026-09-25,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,159.86,8.0,0.0,,180.0
+2026-09-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,445.29,8.0,0.0,,480.0
+2026-09-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,436.22,8.0,0.0,,400.0
+2026-09-28,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.3,8.0,0.0,,36.0
+2026-09-28,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,58.9,4.0,4.0,quebra de equipamento,120.0
+2026-09-28,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,358.36,8.0,0.0,,350.0
+2026-09-28,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,0.0,0.0,8.0,chuva,90.0
+2026-09-28,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,0.0,0.0,8.0,chuva,120.0
+2026-09-28,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,0.0,0.0,8.0,chuva,1200.0
+2026-09-28,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.82,8.0,0.0,,40.0
+2026-09-28,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,198.32,8.0,0.0,,180.0
+2026-09-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,439.45,8.0,0.0,,480.0
+2026-09-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,409.55,8.0,0.0,,400.0
+2026-09-29,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.12,8.0,0.0,,36.0
+2026-09-29,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,96.25,8.0,0.0,,120.0
+2026-09-29,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,356.1,8.0,0.0,,350.0
+2026-09-29,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,98.27,8.0,0.0,,90.0
+2026-09-29,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,114.0,8.0,0.0,,120.0
+2026-09-29,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1068.64,8.0,0.0,,1200.0
+2026-09-29,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,0.0,0.0,8.0,chuva,40.0
+2026-09-29,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,180.0
+2026-09-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,0.0,0.0,8.0,chuva,480.0
+2026-09-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,0.0,0.0,8.0,chuva,400.0
+2026-09-30,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,27.18,8.0,0.0,,36.0
+2026-09-30,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,125.96,8.0,0.0,,120.0
+2026-09-30,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,411.66,8.0,0.0,,350.0
+2026-09-30,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,72.45,8.0,0.0,,90.0
+2026-09-30,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,79.86,6.0,2.0,falta de material,120.0
+2026-09-30,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1024.52,8.0,0.0,,1200.0
+2026-09-30,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,33.51,8.0,0.0,,40.0
+2026-09-30,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,197.71,8.0,0.0,,180.0
+2026-09-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,403.75,8.0,0.0,,480.0
+2026-09-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,321.37,6.0,2.0,quebra de equipamento,400.0
+2026-10-01,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,40.19,8.0,0.0,,36.0
+2026-10-01,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,126.94,8.0,0.0,,120.0
+2026-10-01,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,326.1,8.0,0.0,,350.0
+2026-10-01,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,88.92,8.0,0.0,,90.0
+2026-10-01,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,123.48,8.0,0.0,,120.0
+2026-10-01,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1183.77,8.0,0.0,,1200.0
+2026-10-01,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.15,8.0,0.0,,40.0
+2026-10-01,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,170.69,8.0,0.0,,180.0
+2026-10-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,445.65,8.0,0.0,,480.0
+2026-10-01,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,461.98,8.0,0.0,,400.0
+2026-10-02,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,42.22,8.0,0.0,,36.0
+2026-10-02,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,120.71,8.0,0.0,,120.0
+2026-10-02,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,413.04,8.0,0.0,,350.0
+2026-10-02,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,89.41,7.0,1.0,,90.0
+2026-10-02,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,113.42,8.0,0.0,,120.0
+2026-10-02,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1225.97,8.0,0.0,,1200.0
+2026-10-02,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,32.09,8.0,0.0,,40.0
+2026-10-02,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,94.79,4.0,4.0,quebra de equipamento,180.0
+2026-10-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,527.51,8.0,0.0,,480.0
+2026-10-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,416.97,8.0,0.0,,400.0
+2026-10-05,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.08,8.0,0.0,,36.0
+2026-10-05,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,133.37,8.0,0.0,,120.0
+2026-10-05,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,409.4,8.0,0.0,,350.0
+2026-10-05,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,0.0,0.0,8.0,chuva,90.0
+2026-10-05,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,0.0,0.0,8.0,chuva,120.0
+2026-10-05,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,0.0,0.0,8.0,chuva,1200.0
+2026-10-05,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.26,8.0,0.0,,40.0
+2026-10-05,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,191.81,8.0,0.0,,180.0
+2026-10-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,563.42,8.0,0.0,,480.0
+2026-10-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,444.94,8.0,0.0,,400.0
+2026-10-06,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.98,8.0,0.0,,36.0
+2026-10-06,Galpão Logístico Queimados,Pátio externo,PAV-02,,Aplicação de CBUQ,t,125.36,8.0,0.0,,120.0
+2026-10-06,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,362.98,8.0,0.0,,350.0
+2026-10-06,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,64.14,6.0,2.0,chuva,90.0
+2026-10-06,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,84.82,6.0,2.0,chuva,120.0
+2026-10-06,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1034.84,6.0,2.0,chuva,1200.0
+2026-10-06,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.96,8.0,0.0,,40.0
+2026-10-06,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,188.22,8.0,0.0,,180.0
+2026-10-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,493.46,8.0,0.0,,480.0
+2026-10-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,289.04,5.0,3.0,quebra de equipamento,400.0
+2026-10-07,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,41.83,8.0,0.0,,36.0
+2026-10-07,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,111.6,8.0,0.0,,120.0
+2026-10-07,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,385.67,8.0,0.0,,350.0
+2026-10-07,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,80.79,8.0,0.0,,90.0
+2026-10-07,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,111.65,8.0,0.0,,120.0
+2026-10-07,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1244.65,8.0,0.0,,1200.0
+2026-10-07,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,20.23,4.0,4.0,quebra de equipamento,40.0
+2026-10-07,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,154.41,8.0,0.0,,180.0
+2026-10-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,488.51,8.0,0.0,,480.0
+2026-10-07,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,257.52,5.0,3.0,quebra de equipamento,400.0
+2026-10-08,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,27.82,8.0,0.0,,36.0
+2026-10-08,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,120.53,8.0,0.0,,120.0
+2026-10-08,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,340.42,8.0,0.0,,350.0
+2026-10-08,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,90.73,8.0,0.0,,90.0
+2026-10-08,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,102.82,8.0,0.0,,120.0
+2026-10-08,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1070.33,8.0,0.0,,1200.0
+2026-10-08,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.85,8.0,0.0,,40.0
+2026-10-08,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,195.13,8.0,0.0,,180.0
+2026-10-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,497.93,8.0,0.0,,480.0
+2026-10-08,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,349.52,8.0,0.0,,400.0
+2026-10-09,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.31,8.0,0.0,,36.0
+2026-10-09,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,50.66,4.0,4.0,falta de material,120.0
+2026-10-09,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,352.93,8.0,0.0,,350.0
+2026-10-09,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,97.36,8.0,0.0,,90.0
+2026-10-09,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,103.32,8.0,0.0,,120.0
+2026-10-09,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1077.34,8.0,0.0,,1200.0
+2026-10-09,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,34.49,8.0,0.0,,40.0
+2026-10-09,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,192.75,8.0,0.0,,180.0
+2026-10-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,480.17,8.0,0.0,,480.0
+2026-10-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,384.08,8.0,0.0,,400.0
+2026-10-12,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.05,8.0,0.0,,36.0
+2026-10-12,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,132.91,8.0,0.0,,120.0
+2026-10-12,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,335.56,8.0,0.0,,350.0
+2026-10-12,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,104.78,8.0,0.0,,90.0
+2026-10-12,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,104.65,8.0,0.0,,120.0
+2026-10-12,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1143.96,8.0,0.0,,1200.0
+2026-10-12,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.97,8.0,0.0,,40.0
+2026-10-12,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,215.03,8.0,0.0,,180.0
+2026-10-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,508.11,8.0,0.0,,480.0
+2026-10-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,347.33,8.0,0.0,,400.0
+2026-10-13,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.05,8.0,0.0,,36.0
+2026-10-13,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,114.89,8.0,0.0,,120.0
+2026-10-13,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,415.34,8.0,0.0,,350.0
+2026-10-13,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,87.06,8.0,0.0,,90.0
+2026-10-13,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,112.79,8.0,0.0,,120.0
+2026-10-13,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1521.19,8.0,0.0,,1200.0
+2026-10-13,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,22.73,5.0,3.0,chuva,40.0
+2026-10-13,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,117.86,5.0,3.0,chuva,180.0
+2026-10-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,252.28,5.0,3.0,chuva,480.0
+2026-10-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,245.71,7.0,1.0,,400.0
+2026-10-14,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,39.44,8.0,0.0,,36.0
+2026-10-14,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,109.61,8.0,0.0,,120.0
+2026-10-14,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,358.47,8.0,0.0,,350.0
+2026-10-14,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,85.74,8.0,0.0,,90.0
+2026-10-14,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,98.37,8.0,0.0,,120.0
+2026-10-14,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,554.78,4.0,4.0,falta de material,1200.0
+2026-10-14,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.6,8.0,0.0,,40.0
+2026-10-14,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,173.85,8.0,0.0,,180.0
+2026-10-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,515.64,8.0,0.0,,480.0
+2026-10-14,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,347.79,8.0,0.0,,400.0
+2026-10-15,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,38.32,8.0,0.0,,36.0
+2026-10-15,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,117.6,8.0,0.0,,120.0
+2026-10-15,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,384.76,8.0,0.0,,350.0
+2026-10-15,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,110.51,8.0,0.0,,90.0
+2026-10-15,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,112.81,8.0,0.0,,120.0
+2026-10-15,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1201.44,8.0,0.0,,1200.0
+2026-10-15,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,18.47,4.0,4.0,chuva,40.0
+2026-10-15,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,111.91,4.0,4.0,chuva,180.0
+2026-10-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,293.57,4.0,4.0,chuva,480.0
+2026-10-15,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,189.42,4.0,4.0,chuva,400.0
+2026-10-16,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.39,8.0,0.0,,36.0
+2026-10-16,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,109.96,8.0,0.0,,120.0
+2026-10-16,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,356.84,8.0,0.0,,350.0
+2026-10-16,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,102.04,8.0,0.0,,90.0
+2026-10-16,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.44,8.0,0.0,,120.0
+2026-10-16,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1073.0,8.0,0.0,,1200.0
+2026-10-16,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.47,8.0,0.0,,40.0
+2026-10-16,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,174.7,8.0,0.0,,180.0
+2026-10-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,502.5,8.0,0.0,,480.0
+2026-10-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,516.61,8.0,0.0,,400.0
+2026-10-19,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,40.04,8.0,0.0,,36.0
+2026-10-19,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,108.74,8.0,0.0,,120.0
+2026-10-19,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,370.48,8.0,0.0,,350.0
+2026-10-19,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,79.37,8.0,0.0,,90.0
+2026-10-19,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,125.58,8.0,0.0,,120.0
+2026-10-19,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1118.06,8.0,0.0,,1200.0
+2026-10-19,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,39.25,8.0,0.0,,40.0
+2026-10-19,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,195.99,8.0,0.0,,180.0
+2026-10-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,497.54,8.0,0.0,,480.0
+2026-10-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,392.55,8.0,0.0,,400.0
+2026-10-20,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,38.83,8.0,0.0,,36.0
+2026-10-20,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,124.86,8.0,0.0,,120.0
+2026-10-20,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,359.25,8.0,0.0,,350.0
+2026-10-20,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,48.49,4.0,4.0,chuva,90.0
+2026-10-20,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,55.96,4.0,4.0,chuva,120.0
+2026-10-20,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,517.18,4.0,4.0,chuva,1200.0
+2026-10-20,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,36.63,8.0,0.0,,40.0
+2026-10-20,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,180.35,8.0,0.0,,180.0
+2026-10-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,375.12,6.0,2.0,falta de material,480.0
+2026-10-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,424.58,8.0,0.0,,400.0
+2026-10-21,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.95,8.0,0.0,,36.0
+2026-10-21,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,104.23,8.0,0.0,,120.0
+2026-10-21,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,334.8,8.0,0.0,,350.0
+2026-10-21,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,90.22,8.0,0.0,,90.0
+2026-10-21,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,110.34,8.0,0.0,,120.0
+2026-10-21,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1199.61,8.0,0.0,,1200.0
+2026-10-21,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,7.46,2.0,6.0,chuva,40.0
+2026-10-21,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,47.3,2.0,6.0,chuva,180.0
+2026-10-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,111.5,2.0,6.0,chuva,480.0
+2026-10-21,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,105.1,2.0,6.0,chuva,400.0
+2026-10-22,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.03,8.0,0.0,,36.0
+2026-10-22,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,130.0,8.0,0.0,,120.0
+2026-10-22,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,359.28,8.0,0.0,,350.0
+2026-10-22,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,98.9,8.0,0.0,,90.0
+2026-10-22,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,113.03,7.0,1.0,,120.0
+2026-10-22,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1202.25,8.0,0.0,,1200.0
+2026-10-22,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,23.52,5.0,3.0,chuva,40.0
+2026-10-22,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,117.17,5.0,3.0,chuva,180.0
+2026-10-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,303.15,5.0,3.0,chuva,480.0
+2026-10-22,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,242.47,5.0,3.0,chuva,400.0
+2026-10-23,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.07,8.0,0.0,,36.0
+2026-10-23,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,127.79,8.0,0.0,,120.0
+2026-10-23,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,373.16,8.0,0.0,,350.0
+2026-10-23,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,94.33,8.0,0.0,,90.0
+2026-10-23,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,89.89,8.0,0.0,,120.0
+2026-10-23,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1359.13,8.0,0.0,,1200.0
+2026-10-23,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,30.53,8.0,0.0,,40.0
+2026-10-23,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,179.89,8.0,0.0,,180.0
+2026-10-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,437.87,8.0,0.0,,480.0
+2026-10-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,352.91,7.0,1.0,falta de material,400.0
+2026-10-26,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,17.98,4.0,4.0,chuva,36.0
+2026-10-26,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,59.45,4.0,4.0,chuva,120.0
+2026-10-26,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,202.19,4.0,4.0,chuva,350.0
+2026-10-26,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,74.5,8.0,0.0,,90.0
+2026-10-26,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,117.42,8.0,0.0,,120.0
+2026-10-26,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1322.38,8.0,0.0,,1200.0
+2026-10-26,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.56,8.0,0.0,,40.0
+2026-10-26,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,175.29,8.0,0.0,,180.0
+2026-10-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,475.74,8.0,0.0,,480.0
+2026-10-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,379.78,8.0,0.0,,400.0
+2026-10-27,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,29.29,8.0,0.0,,36.0
+2026-10-27,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,quebra de equipamento,120.0
+2026-10-27,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,296.77,8.0,0.0,,350.0
+2026-10-27,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,109.12,8.0,0.0,,90.0
+2026-10-27,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,119.55,8.0,0.0,,120.0
+2026-10-27,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1319.93,8.0,0.0,,1200.0
+2026-10-27,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,32.1,8.0,0.0,,40.0
+2026-10-27,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,226.73,8.0,0.0,,180.0
+2026-10-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,501.09,8.0,0.0,,480.0
+2026-10-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,454.26,8.0,0.0,,400.0
+2026-10-28,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.18,8.0,0.0,,36.0
+2026-10-28,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,127.62,8.0,0.0,,120.0
+2026-10-28,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,410.37,8.0,0.0,,350.0
+2026-10-28,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,99.86,8.0,0.0,,90.0
+2026-10-28,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.49,8.0,0.0,,120.0
+2026-10-28,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1332.66,8.0,0.0,,1200.0
+2026-10-28,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,42.09,8.0,0.0,,40.0
+2026-10-28,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,206.56,8.0,0.0,,180.0
+2026-10-28,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,206.56,8.0,0.0,,180.0
+2026-10-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,458.71,8.0,0.0,,480.0
+2026-10-28,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,413.78,8.0,0.0,,400.0
+2026-10-29,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.43,8.0,0.0,,36.0
+2026-10-29,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,119.02,7.0,1.0,falta de material,120.0
+2026-10-29,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,319.97,8.0,0.0,,350.0
+2026-10-29,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,94.5,8.0,0.0,,90.0
+2026-10-29,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,101.91,8.0,0.0,,120.0
+2026-10-29,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1207.92,8.0,0.0,,1200.0
+2026-10-29,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,43.73,8.0,0.0,,40.0
+2026-10-29,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,177.26,8.0,0.0,,180.0
+2026-10-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,402.71,8.0,0.0,,480.0
+2026-10-29,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,358.01,8.0,0.0,,400.0
+2026-10-30,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.78,8.0,0.0,,36.0
+2026-10-30,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,-120.98,8.0,0.0,,120.0
+2026-10-30,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,370.88,8.0,0.0,,350.0
+2026-10-30,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,46.98,5.0,3.0,chuva,90.0
+2026-10-30,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,60.83,5.0,3.0,chuva,120.0
+2026-10-30,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,658.95,5.0,3.0,chuva,1200.0
+2026-10-30,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.94,8.0,0.0,,40.0
+2026-10-30,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,209.91,8.0,0.0,,180.0
+2026-10-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,484.48,8.0,0.0,,480.0
+2026-10-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,392.24,8.0,0.0,,400.0
+2026-11-02,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,19.05,5.0,3.0,chuva,36.0
+2026-11-02,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,76.51,5.0,3.0,chuva,120.0
+2026-11-02,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,221.82,5.0,3.0,chuva,350.0
+2026-11-02,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,91.57,8.0,0.0,,90.0
+2026-11-02,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,91.57,8.0,0.0,,90.0
+2026-11-02,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,104.81,8.0,0.0,,120.0
+2026-11-02,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1192.32,8.0,0.0,,1200.0
+2026-11-02,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.86,8.0,0.0,,40.0
+2026-11-02,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,197.23,8.0,0.0,,180.0
+2026-11-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,491.64,8.0,0.0,,480.0
+2026-11-02,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,250.18,5.0,3.0,quebra de equipamento,400.0
+2026-11-03,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,8.74,2.0,6.0,chuva,36.0
+2026-11-03,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,27.1,2.0,6.0,chuva,120.0
+2026-11-03,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,99.35,2.0,6.0,chuva,350.0
+2026-11-03,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,78.19,6.0,2.0,chuva,90.0
+2026-11-03,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,82.58,6.0,2.0,chuva,120.0
+2026-11-03,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,865.65,6.0,2.0,chuva,1200.0
+2026-11-03,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,32.52,8.0,0.0,,40.0
+2026-11-03,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,196.49,8.0,0.0,,180.0
+2026-11-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,350.64,8.0,0.0,,480.0
+2026-11-03,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,248.98,8.0,0.0,,400.0
+2026-11-04,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,28.43,8.0,0.0,,36.0
+2026-11-04,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,110.6,8.0,0.0,,120.0
+2026-11-04,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,338.93,8.0,0.0,,350.0
+2026-11-04,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,63.12,6.0,2.0,chuva,90.0
+2026-11-04,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,89.51,6.0,2.0,chuva,120.0
+2026-11-04,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,800.08,6.0,2.0,chuva,1200.0
+2026-11-04,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,27.59,6.0,2.0,chuva,40.0
+2026-11-04,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,172.63,6.0,2.0,chuva,180.0
+2026-11-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,422.98,6.0,2.0,chuva,480.0
+2026-11-04,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,279.77,6.0,2.0,chuva,400.0
+2026-11-05,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,30.05,8.0,0.0,,36.0
+2026-11-05,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,115.98,8.0,0.0,,120.0
+2026-11-05,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,313.13,8.0,0.0,,350.0
+2026-11-05,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,46.21,4.0,4.0,chuva,90.0
+2026-11-05,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,56.88,4.0,4.0,chuva,120.0
+2026-11-05,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,637.97,4.0,4.0,chuva,1200.0
+2026-11-05,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.2,8.0,0.0,,40.0
+2026-11-05,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,91.6,4.0,4.0,quebra de equipamento,180.0
+2026-11-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,502.5,8.0,0.0,,480.0
+2026-11-05,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,387.7,8.0,0.0,,400.0
+2026-11-06,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,31.15,8.0,0.0,,36.0
+2026-11-06,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,111.23,8.0,0.0,,120.0
+2026-11-06,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,448.5,8.0,0.0,,350.0
+2026-11-06,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,83.13,8.0,0.0,,90.0
+2026-11-06,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,105.71,8.0,0.0,,120.0
+2026-11-06,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1269.21,8.0,0.0,,1200.0
+2026-11-06,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,0.0,0.0,8.0,chuva,40.0
+2026-11-06,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,180.0
+2026-11-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,0.0,0.0,8.0,chuva,480.0
+2026-11-06,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,0.0,0.0,8.0,chuva,400.0
+2026-11-09,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,28.29,8.0,0.0,,36.0
+2026-11-09,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,115.89,8.0,0.0,,120.0
+2026-11-09,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,401.76,8.0,0.0,,350.0
+2026-11-09,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,101.24,8.0,0.0,,90.0
+2026-11-09,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,127.96,8.0,0.0,,120.0
+2026-11-09,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1330.5,8.0,0.0,,1200.0
+2026-11-09,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.64,8.0,0.0,,40.0
+2026-11-09,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,196.71,8.0,0.0,,180.0
+2026-11-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,550.79,8.0,0.0,,480.0
+2026-11-09,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,336.46,8.0,0.0,,400.0
+2026-11-10,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,19.24,5.0,3.0,chuva,36.0
+2026-11-10,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,73.01,5.0,3.0,chuva,120.0
+2026-11-10,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,233.81,5.0,3.0,chuva,350.0
+2026-11-10,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,96.28,8.0,0.0,,90.0
+2026-11-10,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,114.99,8.0,0.0,,120.0
+2026-11-10,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1252.58,8.0,0.0,,1200.0
+2026-11-10,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.02,8.0,0.0,,40.0
+2026-11-10,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,199.36,8.0,0.0,,180.0
+2026-11-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,527.35,8.0,0.0,,480.0
+2026-11-10,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,404.98,8.0,0.0,,400.0
+2026-11-11,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,38.11,8.0,0.0,,36.0
+2026-11-11,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,130.72,8.0,0.0,,120.0
+2026-11-11,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,383.0,8.0,0.0,,350.0
+2026-11-11,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,91.89,8.0,0.0,,90.0
+2026-11-11,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.27,8.0,0.0,,120.0
+2026-11-11,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,99.27,8.0,0.0,,120.0
+2026-11-11,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1367.04,8.0,0.0,,1200.0
+2026-11-11,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.28,8.0,0.0,,40.0
+2026-11-11,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,202.42,8.0,0.0,,180.0
+2026-11-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,585.0,8.0,0.0,,480.0
+2026-11-11,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,387.7,8.0,0.0,,400.0
+2026-11-12,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,0.0,0.0,8.0,chuva,36.0
+2026-11-12,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,120.0
+2026-11-12,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,0.0,0.0,8.0,chuva,350.0
+2026-11-12,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,0.0,0.0,8.0,chuva,90.0
+2026-11-12,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,0.0,0.0,8.0,chuva,120.0
+2026-11-12,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,0.0,0.0,8.0,chuva,1200.0
+2026-11-12,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.42,8.0,0.0,,40.0
+2026-11-12,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,194.4,8.0,0.0,,180.0
+2026-11-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,459.83,8.0,0.0,,480.0
+2026-11-12,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,416.85,8.0,0.0,,400.0
+2026-11-13,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,32.01,8.0,0.0,,36.0
+2026-11-13,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,130.96,8.0,0.0,,120.0
+2026-11-13,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,423.1,8.0,0.0,,350.0
+2026-11-13,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,83.44,8.0,0.0,,90.0
+2026-11-13,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,110.54,8.0,0.0,,120.0
+2026-11-13,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1372.84,8.0,0.0,,1200.0
+2026-11-13,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,35.79,8.0,0.0,,40.0
+2026-11-13,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,168.8,8.0,0.0,,180.0
+2026-11-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,0.0,0.0,8.0,quebra de equipamento,480.0
+2026-11-13,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,327.12,8.0,0.0,,400.0
+2026-11-16,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,33.56,8.0,0.0,,36.0
+2026-11-16,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,128.36,8.0,0.0,,120.0
+2026-11-16,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,344.61,8.0,0.0,,350.0
+2026-11-16,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,0.0,0.0,8.0,chuva,90.0
+2026-11-16,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,0.0,0.0,8.0,chuva,120.0
+2026-11-16,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,0.0,0.0,8.0,chuva,1200.0
+2026-11-16,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,23.94,5.0,3.0,chuva,40.0
+2026-11-16,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,121.21,5.0,3.0,chuva,180.0
+2026-11-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,329.21,5.0,3.0,chuva,480.0
+2026-11-16,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,253.33,5.0,3.0,chuva,400.0
+2026-11-17,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,30.92,8.0,0.0,,36.0
+2026-11-17,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,134.56,8.0,0.0,,120.0
+2026-11-17,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,336.2,8.0,0.0,,350.0
+2026-11-17,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,104.08,8.0,0.0,,90.0
+2026-11-17,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,77.87,8.0,0.0,,120.0
+2026-11-17,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,439.14,4.0,4.0,falta de material,1200.0
+2026-11-17,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,37.55,8.0,0.0,,40.0
+2026-11-17,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,207.66,8.0,0.0,,180.0
+2026-11-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,477.92,8.0,0.0,,480.0
+2026-11-17,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,393.41,8.0,0.0,,400.0
+2026-11-18,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,25.83,6.0,2.0,chuva,36.0
+2026-11-18,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,85.94,6.0,2.0,chuva,120.0
+2026-11-18,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,268.48,6.0,2.0,chuva,350.0
+2026-11-18,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,19.07,2.0,6.0,chuva,90.0
+2026-11-18,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,30.88,2.0,6.0,chuva,120.0
+2026-11-18,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,276.09,2.0,6.0,chuva,1200.0
+2026-11-18,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.38,8.0,0.0,,40.0
+2026-11-18,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,200.74,8.0,0.0,,180.0
+2026-11-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,247.97,4.0,4.0,quebra de equipamento,480.0
+2026-11-18,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,370.14,8.0,0.0,,400.0
+2026-11-19,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.03,8.0,0.0,,36.0
+2026-11-19,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,129.82,8.0,0.0,,120.0
+2026-11-19,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,341.41,8.0,0.0,,350.0
+2026-11-19,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,101.31,8.0,0.0,,90.0
+2026-11-19,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,100.61,8.0,0.0,,120.0
+2026-11-19,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1092.14,8.0,0.0,,1200.0
+2026-11-19,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,32.23,8.0,0.0,,40.0
+2026-11-19,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,170.03,8.0,0.0,,180.0
+2026-11-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,458.19,8.0,0.0,,480.0
+2026-11-19,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,370.92,8.0,0.0,,400.0
+2026-11-20,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,36.37,8.0,0.0,,36.0
+2026-11-20,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,132.23,8.0,0.0,,120.0
+2026-11-20,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,350.65,8.0,0.0,,350.0
+2026-11-20,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,26.65,2.0,6.0,chuva,90.0
+2026-11-20,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,25.58,2.0,6.0,chuva,120.0
+2026-11-20,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,297.49,2.0,6.0,chuva,1200.0
+2026-11-20,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,38.44,8.0,0.0,,40.0
+2026-11-20,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,195.73,8.0,0.0,,180.0
+2026-11-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,617.28,8.0,0.0,,480.0
+2026-11-20,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,449.7,8.0,0.0,,400.0
+2026-11-23,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.77,8.0,0.0,,36.0
+2026-11-23,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,0.0,0.0,8.0,quebra de equipamento,120.0
+2026-11-23,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,291.04,8.0,0.0,,350.0
+2026-11-23,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,0.0,0.0,8.0,chuva,90.0
+2026-11-23,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,0.0,0.0,8.0,chuva,120.0
+2026-11-23,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,0.0,0.0,8.0,chuva,1200.0
+2026-11-23,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,42.12,8.0,0.0,,40.0
+2026-11-23,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,104.9,5.0,3.0,quebra de equipamento,180.0
+2026-11-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,473.36,8.0,0.0,,480.0
+2026-11-23,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,366.74,8.0,0.0,,400.0
+2026-11-24,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,24.72,6.0,2.0,chuva,36.0
+2026-11-24,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,91.27,6.0,2.0,chuva,120.0
+2026-11-24,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,255.59,6.0,2.0,chuva,350.0
+2026-11-24,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,77.38,8.0,0.0,,90.0
+2026-11-24,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,87.58,8.0,0.0,,120.0
+2026-11-24,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1251.76,8.0,0.0,,1200.0
+2026-11-24,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,8.36,2.0,6.0,chuva,40.0
+2026-11-24,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,39.51,2.0,6.0,chuva,180.0
+2026-11-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,110.18,2.0,6.0,chuva,480.0
+2026-11-24,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,95.75,2.0,6.0,chuva,400.0
+2026-11-25,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,18.36,5.0,3.0,chuva,36.0
+2026-11-25,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,81.72,5.0,3.0,chuva,120.0
+2026-11-25,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,242.55,5.0,3.0,chuva,350.0
+2026-11-25,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,77.63,8.0,0.0,,90.0
+2026-11-25,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,112.63,8.0,0.0,,120.0
+2026-11-25,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1131.97,8.0,0.0,,1200.0
+2026-11-25,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,10.52,2.0,6.0,chuva,40.0
+2026-11-25,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,44.24,2.0,6.0,chuva,180.0
+2026-11-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,-140.36,2.0,6.0,chuva,480.0
+2026-11-25,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,125.53,2.0,6.0,chuva,400.0
+2026-11-26,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,35.43,8.0,0.0,,36.0
+2026-11-26,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,120.19,8.0,0.0,,120.0
+2026-11-26,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,322.88,8.0,0.0,,350.0
+2026-11-26,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,88.87,8.0,0.0,,90.0
+2026-11-26,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,98.53,8.0,0.0,,120.0
+2026-11-26,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1112.96,8.0,0.0,,1200.0
+2026-11-26,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,0.0,0.0,8.0,chuva,40.0
+2026-11-26,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,0.0,0.0,8.0,chuva,180.0
+2026-11-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,0.0,0.0,8.0,chuva,480.0
+2026-11-26,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,0.0,0.0,8.0,chuva,400.0
+2026-11-27,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,28.67,8.0,0.0,,36.0
+2026-11-27,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,133.4,8.0,0.0,,120.0
+2026-11-27,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,327.05,8.0,0.0,,350.0
+2026-11-27,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,48.33,4.0,4.0,falta de material,90.0
+2026-11-27,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,103.77,7.0,1.0,,120.0
+2026-11-27,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,1206.41,8.0,0.0,,1200.0
+2026-11-27,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,25.95,6.0,2.0,chuva,40.0
+2026-11-27,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,137.1,6.0,2.0,chuva,180.0
+2026-11-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,314.58,6.0,2.0,chuva,480.0
+2026-11-27,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,313.21,6.0,2.0,chuva,400.0
+2026-11-30,Galpão Logístico Queimados,Fundação,EST-01,Ricardo Gomes,Concretagem de sapata,m³,34.03,8.0,0.0,,36.0
+2026-11-30,Galpão Logístico Queimados,Pátio externo,PAV-02,Sérgio Martins,Aplicação de CBUQ,t,122.52,8.0,0.0,,120.0
+2026-11-30,Galpão Logístico Queimados,Piso industrial,PIS-01,Fábio Costa,Execução de piso,m²,368.3,8.0,0.0,,350.0
+2026-11-30,Loteamento Jardim Esperança,Rede de esgoto,DRE-02,Luiz Ferreira,Escavação de vala,m³,57.19,5.0,3.0,chuva,90.0
+2026-11-30,Loteamento Jardim Esperança,Quadras 1-6,MEI-01,Roberto Alves,Assentamento de meio-fio,m,68.35,5.0,3.0,chuva,120.0
+2026-11-30,Loteamento Jardim Esperança,Quadras 1-6,TER-03,Paulo Santos,Regularização de subleito,m²,836.73,5.0,3.0,chuva,1200.0
+2026-11-30,Pavimentação Estrada Vicinal,Drenagem,DRE-01,Antônio Reis,Assentamento de tubo,m,40.96,8.0,0.0,,40.0
+2026-11-30,Pavimentação Estrada Vicinal,Pavimento km 0-2,PAV-01,José Pereira,Aplicação de CBUQ,t,103.15,4.0,4.0,falta de material,180.0
+2026-11-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-01,Carlos Souza,Escavação e carga,m³,504.95,8.0,0.0,,480.0
+2026-11-30,Pavimentação Estrada Vicinal,Terraplenagem km 0-4,TER-02,Marcos Lima,Compactação de aterro,m³,440.07,8.0,0.0,,400.0
