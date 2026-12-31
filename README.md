@@ -1,5 +1,7 @@
 # Relatório de Produção de Obra
 
+[![Testes](https://github.com/FelipeBarboza1990/relatorio-producao-obra/actions/workflows/tests.yml/badge.svg)](https://github.com/FelipeBarboza1990/relatorio-producao-obra/actions/workflows/tests.yml)
+
 Automação do apontamento diário de produção de obra: um script lê o CSV com os lançamentos das equipes, aponta os erros de digitação, calcula produtividade, aderência à meta e horas paradas, e gera o relatório mensal em Excel (com formatação condicional e gráficos nativos) e gráficos PNG. Os dados são **sintéticos**, gerados com semente fixa; não são dados de nenhuma empresa.
 
 **Problema.** Trabalhei mais de 6 anos em obra (Construlagos, Vile Romi, Masterpav) fazendo apontamento de produção, pesagem e controle de equipes à mão no Excel: copiar os lançamentos do dia, conferir linha por linha, somar por equipe, comparar com a meta e montar o resumo do mês. Erro de digitação (campo em branco, número com sinal trocado, lançamento repetido) só aparecia quando o total não batia. Este projeto faz esse trabalho com um comando: valida tudo, separa as linhas com problema e entrega a planilha pronta.
